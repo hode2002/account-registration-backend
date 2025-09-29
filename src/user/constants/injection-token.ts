@@ -1,0 +1,6 @@
+export const USER_TOKENS = {
+    SERVICES: {
+        COMMAND_SERVICE: "USER_COMMAND_SERVICE",
+        QUERY_SERVICE: "USER_QUERY_SERVICE",
+    }
+}
